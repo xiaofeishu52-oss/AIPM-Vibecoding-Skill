@@ -1,0 +1,60 @@
+{
+  "name": "vibe-prd",
+  "version": "1.1.0",
+  "displayName": "Vibe Coding PRD 撰写规范",
+  "description": "撰写「AI 能直接执行」的 vibe coding PRD。当用户提到「写 PRD」「立项」「我要做一个 X 项目」「PRD 模板」等关键词，或当用户进入项目立项阶段时启用。区别于传统 PRD，本 skill 输出契约式、解耦、可被 AI agent 直接消费的 PRD 文件集。",
+  "author": "zhangapple",
+  "license": "MIT",
+  "type": "agent-skill",
+  "category": "product-management",
+  "tags": [
+    "vibe-coding",
+    "prd",
+    "product-management",
+    "ai-agent",
+    "documentation",
+    "methodology"
+  ],
+  "audience": [
+    "product-manager",
+    "non-technical-users",
+    "vibe-coders"
+  ],
+  "entry": "SKILL.md",
+  "dependencies": {
+    "skills": [],
+    "tools": [
+      "claude-code",
+      "cursor",
+      "windsurf",
+      "cline"
+    ]
+  },
+  "files": {
+    "core": [
+      "SKILL.md",
+      "triggers.md",
+      "checklist.md",
+      "decision-tree.md",
+      "changelog.md"
+    ],
+    "templates": "templates/",
+    "examples": "examples/",
+    "docs": "docs/"
+  },
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "languages": ["zh-CN", "en"],
+  "primaryLanguage": "zh-CN",
+  "createdAt": "2026-05-04",
+  "updatedAt": "2026-05-04",
+  "homepage": null,
+  "repository": null,
+  "compatibility": {
+    "minClaudeCodeVersion": null,
+    "minCursorVersion": null
+  }
+}
